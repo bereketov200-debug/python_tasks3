@@ -1,14 +1,16 @@
-stack = []
+from collections import deque
 
-stack.append(10)
-stack.append(20)
-stack.append(30)
+queue = deque()
 
-print("Стек:", stack)
+queue.append(10)
+queue.append(20)
+queue.append(30)
 
-top = stack.pop()
-print("Верхний элемент удалён:", top)
-print("Стек теперь:", stack)
+print("Очередь:", list(queue))
 
-if stack:
-    print("Сейчас верхний элемент:", stack[-1])
+first = queue.popleft()
+print("Первый элемент удалён:", first)
+print("Очередь теперь:", list(queue))
+
+if queue:
+    print("Сейчас первый элемент:", queue[0])
